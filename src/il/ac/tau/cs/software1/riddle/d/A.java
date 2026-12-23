@@ -37,3 +37,4 @@ public class A {
 			b4.setI(l);
 	}
 }
+}
