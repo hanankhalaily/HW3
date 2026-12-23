@@ -132,8 +132,19 @@ public class Polynomial {
 	 * @post: this polynomial is not changed
 	 */
 	public Polynomial getFirstDerivation() {
-		// TODO (Question 5): implement
-		return null;
+		int degree = getDegree();
+
+		if (degree == 0) {
+			return new Polynomial();
+		}
+
+		double[] result = new double[degree];
+
+		for (int i = 1; i <= degree; i++) {
+			result[i - 1] = i * coefficients[i];
+		}
+
+		return new Polynomial(result);
 	}
 
 	/*
