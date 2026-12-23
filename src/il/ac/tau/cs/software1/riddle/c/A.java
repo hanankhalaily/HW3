@@ -7,7 +7,7 @@ package il.ac.tau.cs.software1.riddle.c;
 public class A {
 	
 	private short k = 1;
-	private int l;
+	private static int l;
 	
 	public A(int l) {
 		this.l=l;
